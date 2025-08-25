@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Performance Overview Dashboard</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      display: flex;
+      background: #f4f2f8;
+      color: #333;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 80px;
+      background: #a288f0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+    }
+
+    .sidebar .icon {
+      font-size: 24px;
+      color: white;
+      margin: 20px 0;
+      cursor: pointer;
+    }
+
+    /* Main content */
+    .main {
+      flex: 1;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      gap: 6px;
+    }
+
+    .logo div {
+      width: 20px;
+      height: 20px;
+      background: #a288f0;
+      border-radius: 4px;
+    }
+
+    .search {
+      background: white;
+      padding: 8px 14px;
+      border-radius: 20px;
+      border: 1px solid #eee;
+    }
+
+    .search input {
+      border: none;
+      outline: none;
+    }
+
+    /* Dashboard grid */
+    .dashboard {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 150px;
+      gap: 20px;
+    }
+
+    .card {
+      background: #b496f7;
+      border-radius: 12px;
+      padding: 20px;
+      color: white;
+      font-weight: bold;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card.large {
+      grid-column: span 2;
+    }
+
+    .card.tall {
+      grid-row: span 2;
+    }
+
+    .card h2 {
+      font-size: 28px;
+    }
+
+    .card p {
+      margin-top: 10px;
+      font-weight: normal;
+    }
+
+    /* Responsive */
+    @media(max-width: 1024px) {
+      .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media(max-width: 600px) {
+      .dashboard {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div>
+      <div class="icon">🏠</div>
+      <div class="icon">📦</div>
+      <div class="icon">💼</div>
+      <div class="icon">👥</div>
+    </div>
+    <div class="icon">⏻</div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    <!-- Topbar -->
+    <div class="topbar">
+      <div class="logo">
+        <div></div><div></div><div></div><div></div>
+      </div>
+      <div class="search">
+        <input type="text" placeholder="Search">
+      </div>
+    </div>
+
+    <h1>Performance Overview</h1>
+
+    <!-- Dashboard Cards -->
+    <div class="dashboard">
+      <div class="card">
+        <h2>10.431</h2>
+        <p>Production Volume</p>
+      </div>
+      <div class="card">
+        <h2>7.061</h2>
+        <p>Order Volume</p>
+      </div>
+      <div class="card">
+        <h2>$ 29 m</h2>
+        <p>Sales Revenue</p>
+      </div>
+      <div class="card tall">
+        <h2>267</h2>
+        <p>Total Machines</p>
+        <br>
+        <h2>$ 1.137.061</h2>
+        <p>Production Costs</p>
+        <br>
+        <h2>789.03</h2>
+        <p>Waste Produced</p>
+      </div>
+      <div class="card large">
+        <p>[Line Chart Placeholder]</p>
+      </div>
+      <div class="card large">
+        <p>[Pie Chart & Stats Placeholder]</p>
+      </div>
+      <div class="card">
+        <p>[Scatter Chart Placeholder]</p>
+      </div>
+      <div class="card">
+        <p>[Bar Chart Placeholder]</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Larana Inc</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #6a953a; /* hijau background */
+      color: #335522;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: #6a953a;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #f8f8e3;
+    }
+
+    .logo img {
+      width: 30px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .btn-order {
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: 2px solid #fff;
+      background: transparent;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn-order:hover {
+      background: #fff;
+      color: #6a953a;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 60px;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-text {
+      background: #f8f8e3;
+      border-radius: 20px;
+      padding: 40px;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      color: #6a953a;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .hero-text p {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .hero-text .buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    .btn-primary {
+      background: #6a953a;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: #6a953a;
+      padding: 12px 24px;
+      border: 2px solid #6a953a;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* Grid Menu */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);
+    }
+
+    .card h3 {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      z-index: 2;
+    }
+
+    .card .plus {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: #fff;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: bold;
+      color: #6a953a;
+      z-index: 2;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .menu-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .menu-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" alt="logo">
+      Larana, Inc.
+    </div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Store</a>
+      <a href="#">About Us</a>
+      <a href="#">FAQ</a>
+    </div>
+    <button class="btn-order">Order Now</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <!-- Text -->
+    <div class="hero-text">
+      <h1>Something Healthy<br>Something tasty</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque pellentesque pretium neque, 
+         et accumsan enim gravida in. Praesent risus ante, malesuada nec tincidunt ut.</p>
+      <div class="buttons">
+        <button class="btn-primary">Order Now</button>
+        <button class="btn-secondary">Learn More</button>
+      </div>
+    </div>
+
+    <!-- Grid Menu -->
+    <div class="menu-grid">
+      <div class="card">
+        <img src="img-1.jpeg" alt="NutriVital">
+        <h3>NutriVital</h3>
+        <div class="plus">+</div>
+      </div>
+      <div class="card">
+        <img src="img-2.jpeg" alt="FitFuel">
+        <h3>FitFuel</h3>
+        <div class="plus">+</div>
+      </div>
+      <div class="card">
+        <img src="img-3.jpeg"alt="WellnessBites">
+        <h3>WellnessBites</h3>
+        <div class="plus">+</div>
+      </div>
+      <div class="card">
+        <img src="img-4.jpeg" alt="CleanEats">
+        <h3>CleanEats</h3>
+        <div class="plus">+</div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
